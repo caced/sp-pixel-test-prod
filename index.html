@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prod test pixel</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.5}button{padding:10px 18px;font-size:16px;margin:4px}</style>
+</head>
+<body>
+<h1>Прод тест пиксель</h1>
+<p>Тестовая страница для SendPulse Pixel (prod). Project ID: <code>369ae7df-5447-424e-bd69-a38c41a132f9</code>.</p>
+<p><a href="page2.html">Вторая страница</a></p>
+<button id="btn-buy">Купить</button>
+<button id="btn-signup">Подписаться</button>
+<form id="lead-form" onsubmit="event.preventDefault();this.querySelector('p').textContent='Отправлено'">
+  <p></p>
+  <input name="email" type="email" placeholder="email">
+  <button type="submit">Отправить форму</button>
+</form>
+<script async src="https://spxl.supportsrc.com/pulsepix.js" data-project-id="369ae7df-5447-424e-bd69-a38c41a132f9"></script>
+</body>
+</html>
