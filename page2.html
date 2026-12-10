@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prod test pixel — page 2</title>
 </head>
-<body><h1>Страница 2</h1><p><a href="./">На главную</a></p><script async src="https://spxl.supportsrc.com/pulsepix.js" data-project-id="369ae7df-5447-424e-bd69-a38c41a132f9"></script>
+<body><h1>Страница 2</h1><p><a href="./">На главную</a></p>
+<p><button id="btn-manual" onclick="window.SP_PIN.fireEvent('67754b99-eea2-45e7-a820-0736de0dbe83');document.getElementById('log').textContent+='fireEvent '+new Date().toLocaleTimeString()+'\n'">Ручное событие (fireEvent)</button></p><pre id="log"></pre>
+<form id="lead-form" onsubmit="event.preventDefault();this.querySelector('p').textContent='Отправлено'"><p></p><input name="email" type="email" placeholder="email"><button type="submit">Отправить форму</button></form>
+<script async src="https://spxl.supportsrc.com/pulsepix.js" data-project-id="369ae7df-5447-424e-bd69-a38c41a132f9"></script>
 </body>
 </html>

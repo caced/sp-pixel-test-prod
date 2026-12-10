@@ -10,6 +10,7 @@
 <h1>Прод тест пиксель</h1>
 <p>Тестовая страница для SendPulse Pixel (prod). Project ID: <code>369ae7df-5447-424e-bd69-a38c41a132f9</code>.</p>
 <p><a href="page2.html">Вторая страница</a></p>
+<p><button id="btn-manual" onclick="window.SP_PIN.fireEvent('67754b99-eea2-45e7-a820-0736de0dbe83');document.getElementById('log').textContent+='fireEvent '+new Date().toLocaleTimeString()+'\n'">Ручное событие (fireEvent)</button></p><pre id="log"></pre>
 <button id="btn-buy">Купить</button>
 <button id="btn-signup">Подписаться</button>
 <form id="lead-form" onsubmit="event.preventDefault();this.querySelector('p').textContent='Отправлено'">
